@@ -29,6 +29,8 @@ Cada aba tem endereço próprio: `brasileiropsi.com.br/#neuro` abre direto na p�
 index.html                    todo o site — estrutura, estilo e comportamento
 preview.jpg                   imagem que aparece ao compartilhar o link
 CNAME                         domínio personalizado (só para GitHub Pages)
+monografia/index.html         monografia de graduação (PUC-Rio, 2015) na íntegra
+                              → brasileiropsi.com.br/monografia/ (link do Linktree)
 README.md                     este arquivo
 img/
   priscila-retrato.jpg        abertura, 1200×1800
